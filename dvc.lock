@@ -48,12 +48,12 @@ stages:
       size: 1959
     params:
       params.yaml:
-        feature_engineering.n_festures: 20
+        feature_engineering.n_festures: 50
     outs:
     - path: data/fe
       hash: md5
-      md5: dcc84479b1440a7b6885b0174000b095.dir
-      size: 53668
+      md5: 428035ac5096e1d9ae4bd0845c69c1ae.dir
+      size: 123988
       nfiles: 2
   model:
     cmd: python3 src/models/model.py
