@@ -1,7 +1,7 @@
 import pandas as pd
 import numpy as np
 import os
-from sklearn.feature_extraction.text import CountVectorizer
+from sklearn.feature_extraction.text import CountVectorizer, TfidfVectorizer
 import yaml
 import logging
 
@@ -42,7 +42,7 @@ def normalize_features(df, n_features):
     X = df["comment"]
     y = df["label"]
 
-    vectorizer = CountVectorizer(max_features=n_features)
+    vectorizer = TfidfVectorizer(max_features=n_features)
 
     X_bow = vectorizer.fit_transform(X)
 
