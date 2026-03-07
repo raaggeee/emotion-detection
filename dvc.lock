@@ -60,8 +60,8 @@ stages:
     deps:
     - path: data/fe
       hash: md5
-      md5: dcc84479b1440a7b6885b0174000b095.dir
-      size: 53668
+      md5: 428035ac5096e1d9ae4bd0845c69c1ae.dir
+      size: 123988
       nfiles: 2
     - path: src/models/model.py
       hash: md5
@@ -73,15 +73,15 @@ stages:
     outs:
     - path: models/model.pkl
       hash: md5
-      md5: 93c2bc7c3543369154990963b87f1785
-      size: 45244
+      md5: 187286f752318b566cc9ce96c706781f
+      size: 44668
   model_eval:
     cmd: python3 src/models/model_eval.py
     deps:
     - path: models/model.pkl
       hash: md5
-      md5: 93c2bc7c3543369154990963b87f1785
-      size: 45244
+      md5: 187286f752318b566cc9ce96c706781f
+      size: 44668
     - path: src/models/model_eval.py
       hash: md5
       md5: 341e7da522007fafc15770f4dbc7b279
@@ -89,5 +89,5 @@ stages:
     outs:
     - path: reports/metrics.json
       hash: md5
-      md5: ecd415a008c51f5fc2df80b2acdcac79
+      md5: f55af077ac8f376ee84e179c3e5d4609
       size: 71
